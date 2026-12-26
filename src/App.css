@@ -1,0 +1,133 @@
+.app {
+  max-width: 540px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h1 { font-size: 1.4rem; margin-bottom: 1rem; }
+
+/* Форма */
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.todo-form input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.todo-form button {
+  padding: 0.5rem 1rem;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Фильтры */
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.filters button {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.filters button.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+/* Список */
+.todo-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.todo-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+.todo-list li span {
+  flex: 1;
+  cursor: pointer;
+  word-break: break-word;
+}
+.todo-list li.completed span {
+  text-decoration: line-through;
+  color: #999;
+}
+.todo-list li button {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Поле редактирования */
+.edit-input {
+  flex: 1;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid #2563eb;
+  border-radius: 4px;
+  font-size: inherit;
+  outline: none;
+}
+
+/* Пустой список */
+.empty {
+  color: #999;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Футер */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee;
+  padding-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+.counter {
+  font-weight: 500;
+}
+.clear-btn {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #ef4444;
+  background: #fff;
+  color: #ef4444;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.clear-btn:hover:not(:disabled) {
+  background: #ef4444;
+  color: #fff;
+}
+.clear-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  border-color: #ccc;
+  color: #999;
+}
